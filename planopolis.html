@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planopolis 2026</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div id="intro-screen">
+        <div class="intro-content">
+            <img src="planopolis26.png" alt="Logo" class="intro-logo">
+        </div>
+    </div>
+
+    <img src="putar-kiri.png" alt="Side L" class="side-animasi-kiri">
+    <img src="putar-kanan.png" alt="Side R" class="side-animasi-kanan">
+
+    <nav class="navbar">
+        <div class="nav-brand">
+            <img src="planopolis26.png" alt="Logo" class="nav-logo">
+        </div>
+        <a href="#search-section" class="btn-nav">Cari Rumahmu &rarr;</a>
+    </nav>
+
+    <section class="hero-section" id="beranda">
+        <div class="hero-box-container">
+            <img src="planopolis26.png" alt="Title" class="hero-title-img">
+            
+            <div class="hero-content-box">
+                <p class="hero-desc">
+                    Selamat datang di Planopolis 2026! Planopolis merupakan Big Event yang diselenggarakan oleh Himpunan Mahasiswa Planologi (HMPL) ITS untuk meningkatkan citra Perencanaan Wilayah dan Kota (PWK) ITS di masyarakat luas. Untuk mencapainya, dibuatlah Planopolis untuk mengenalkan keilmuan PWK dan PWK ITS kepada masyarakat luas terutama siswa-siswi SMA/K sederajat dan mahasiswa. Dengan tujuan sebagai wadah perlombaan sekaligus sarana pengenalan bagi siswa-siswi SMA/K sederajat dan mahasiswa untuk mengembangkan kemampuan berpikir kritis serta meningkatkan pemahaman masyarakat terhadap dunia Perencanaan Wilayah dan Kota (PWK).
+                </p>
+                <a href="#search-section" class="btn-primary hero-btn">Mulai Eksplorasi &darr;</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="search-section" id="search-section">
+        <div class="app-container">
+            <img src="findhome.png" alt="Find Home" class="section-title-img">
+            
+            <div class="input-group">
+                <label>Masukkan NRP*</label>
+                <div class="search-box">
+                    <input type="text" id="input-nrp" placeholder="Contoh: 5015252026">
+                    <button type="button" id="btn-cari">Cari</button>
+                </div>
+            </div>
+            
+            <div id="hasil-pencarian" class="hidden"></div>
+        </div>
+    </section>
+
+    <footer class="footer-sosmed">
+        <div class="sosmed-badge">
+            <a href="https://www.instagram.com/planopolisits/" target="_blank" rel="noopener noreferrer">
+                <i class="fab fa-instagram"></i> @planopolisits
+            </a>
+            <span class="divider">|</span>
+            <a href="https://www.instagram.com/urplanhmpl/" target="_blank" rel="noopener noreferrer">
+                <i class="fab fa-instagram"></i> @urplanhmpl
+            </a>
+            <span class="divider">|</span>
+            <a href="https://www.tiktok.com/@planopolis2026" target="_blank" rel="noopener noreferrer">
+                <i class="fab fa-tiktok"></i> planopolis2026
+            </a>
+            <span class="divider">|</span>
+            <a href="https://www.linkedin.com/company/planopolis/" target="_blank" rel="noopener noreferrer">
+                <i class="fab fa-linkedin"></i> Planopolis ITS
+            </a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
