@@ -119,7 +119,7 @@ const db = {
         coord: "Fawwaz",
         wa: "https://wa.me/6289501612212"
     },
-    "5015241160": {
+    "5015251160": {
         name: "Favian Audric Kenny",
         div: "Operational (Equipment)",
         coord: "Fawwaz",
