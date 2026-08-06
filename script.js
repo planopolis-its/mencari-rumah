@@ -421,49 +421,49 @@ const db = {
     },
     "5015251058": {
         name: "Muhammad Iqbal Fikri",
-        div: "Branding and Marketing (SOCMED Strat)",
+        div: "Branding and Marketing (Social Media Strategist)",
         coord: "Marcella",
         wa: "https://wa.me/6285101615726"
     },
     "5015251123": {
         name: "Shafira Maheswari",
-        div: "Branding and Marketing (SOCMED Strat)",
+        div: "Branding and Marketing (Social Media Strategist)",
         coord: "Marcella",
         wa: "https://wa.me/6285101615726"
     },
     "5015251127": {
         name: "Gisayu Maretanio Duanastiti",
-        div: "Branding and Marketing (SOCMED Strat)",
+        div: "Branding and Marketing (Social Media Strategist)",
         coord: "Marcella",
         wa: "https://wa.me/6285101615726"
     },
     "5015251054": {
         name: "Jasmine Az Zahra",
-        div: "Branding and Marketing (SOCMED Strat)",
+        div: "Branding and Marketing (Social Media Strategist)",
         coord: "Marcella",
         wa: "https://wa.me/6285101615726"
     },
     "5015251079": {
         name: "Nafisha Almas",
-        div: "Branding and Marketing (SOCMED Strat)",
+        div: "Branding and Marketing (Social Media Strategist)",
         coord: "Marcella",
         wa: "https://wa.me/6285101615726"
     },
     "5015261100": {
         name: "Nasywa Shafa Gusti Fakhira",
-        div: "Branding and Marketing (Media Prod)",
+        div: "Branding and Marketing (Media Production)",
         coord: "Omar",
         wa: "https://wa.me/6281334518844"
     },
     "5015251070": {
         name: "Kaysan Abhinaya Taruna",
-        div: "Branding and Marketing (Media Prod)",
+        div: "Branding and Marketing (Media Production)",
         coord: "Omar",
         wa: "https://wa.me/6281334518844"
     },
     "5015251129": {
         name: "Andhara Sheva Az-Zahra",
-        div: "Branding and Marketing (Media Prod)",
+        div: "Branding and Marketing (Media Production)",
         coord: "Omar",
         wa: "https://wa.me/6281334518844"
     }
