@@ -1,8 +1,8 @@
 const db = {
     "5015252026": {
-        name: "POPO",
+        name: "Bepehape",
         div: "Planopolis 2026", 
-        coord: "Mr. Alpha",
+        coord: "Mirjot",
         wa: "https://wa.me/6281259874501"  
     },
     "5015251087": {
@@ -55,12 +55,6 @@ const db = {
     },
     "5015251145": {
         name: "Farras Nareswari",
-        div: "Event (Competition)",
-        coord: "Muaz",
-        wa: "https://wa.me/6285888066940"
-    },
-    "5015251117": {
-        name: "Siska Adelya Paramita",
         div: "Event (Competition)",
         coord: "Muaz",
         wa: "https://wa.me/6285888066940"
@@ -215,8 +209,8 @@ const db = {
         coord: "Alam",
         wa: "https://wa.me/6281334578637"
     },
-    "5015251173": {
-        name: "Christob Yakhin Yesyurun Kabes",
+    "5015251083": {
+        name: "Rasyad Nawfal Kurniawan",
         div: "Decoration",
         coord: "Malva",
         wa: "https://wa.me/6281295307393"
@@ -247,6 +241,12 @@ const db = {
     },
     "5015251094": {
         name: "Mazta Vivada Aryanegara",
+        div: "Decoration",
+        coord: "Malva",
+        wa: "https://wa.me/6281295307393"
+    },
+    "5015251117": {
+        name: "Siska Adelya Paramita",
         div: "Decoration",
         coord: "Malva",
         wa: "https://wa.me/6281295307393"
@@ -283,12 +283,6 @@ const db = {
     },
     "5015251108": {
         name: "Bahruzzaman Arsak",
-        div: "Data Center",
-        coord: "Resthi",
-        wa: "https://wa.me/6285536743327"
-    },
-    "5015251083": {
-        name: "Rasyad Nawfal Kurniawan",
         div: "Data Center",
         coord: "Resthi",
         wa: "https://wa.me/6285536743327"
@@ -341,12 +335,6 @@ const db = {
         coord: "Aima",
         wa: "https://wa.me/6281216529197"
     },
-    "5015251022": {
-        name: "Edgina Aisha Keylana",
-        div: "Finance",
-        coord: "Prianka Gizza",
-        wa: "https://wa.me/6285282422021"
-    },
     "5015251096": {
         name: "Aisyah Nayyara Ilmi",
         div: "Finance",
@@ -385,12 +373,6 @@ const db = {
     },
     "5015251130": {
         name: "Nadia Fibril Salsabila",
-        div: "Finance",
-        coord: "Prianka Gizza",
-        wa: "https://wa.me/6285282422021"
-    },
-    "5015251013": {
-        name: "Tabina Izzatunnisa",
         div: "Finance",
         coord: "Prianka Gizza",
         wa: "https://wa.me/6285282422021"
