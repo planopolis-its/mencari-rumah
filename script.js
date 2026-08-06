@@ -396,7 +396,7 @@ const db = {
         wa: "https://wa.me/6281217109560"
     },
     "5015251110": {
-        nama: "Isna Mubarika",
+        name: "Isna Mubarika",
         div: "Branding and Marketing (Creative Design)",
         coord: "Krisna",
         wa: "https://wa.me/6281217109560"
