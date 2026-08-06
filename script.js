@@ -431,7 +431,7 @@ const db = {
         coord: "Marcella",
         wa: "https://wa.me/6285101615726"
     },
-    "5015261100": {
+    "5015251100": {
         name: "Nasywa Shafa Gusti Fakhira",
         div: "Branding and Marketing (Media Production)",
         coord: "Omar",
